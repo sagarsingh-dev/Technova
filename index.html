@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - IT Training Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation bar -->
+    <header>
+        <nav class="navbar">
+
+            <!-- Website Logo -->
+            <h2 class="logo">TechNova.</h2>
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <!-- welcome Message-->
+            <p class="welcome-text">
+                WELCOME TO TECHNOVA
+            </p>
+
+            <!-- Main Heading -->
+            <h1>
+                Build Your Future With
+                <span>Technology</span>
+            </h1>
+
+            <!-- Description -->
+            <p>
+                Learn new skills, explore modern technologies
+                and build your career with TechNova.
+            </p>
+
+            <!-- Call To Action Buttons -->
+            <div class="hero-buttons">
+                <a href="#services" class="btn">Explore Services</a>
+                <a href="#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="section-heading">
+            <h2>About TechNova</h2>
+            <p>Learn, Build and Grow With Technology</p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                TechNova is a technology training institute
+                focused on helping students develop practical
+                IT skills and build successful careers.
+            </p>
+
+            <p>
+                We provide learning opportunities in Web
+                Development, App Development, UI/UX Design
+                and Digital Marketing.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <!-- section heading -->
+        <div class="section-heading">
+            <h2>Our Services</h2>
+            <p>Explore the services we provide to help you grow.</p>
+        </div>
+
+        <!-- Services Card -->
+        <div class="services-container">
+
+            <!-- service 1 -->
+            <div class="service-card">
+                <img src="./img/web.png" alt="Web Development Service">
+                <h3>Web Development</h3>
+                <p>We create responsive and user-friendly websites for business.</p>
+            </div>
+            <!-- service 2 -->
+            <div class="service-card">
+                <img src="./img/app.png" alt="App Development Service">
+                <h3>App Development</h3>
+                <p>We develop mobile applications with simple and modern designs.</p>
+            </div>
+            <!-- service 3 -->
+            <div class="service-card">
+                <img src="./img/UI.png" alt="UI/UX Design Service">
+                <h3>UI/UX Design</h3>
+                <p>We design attractive and easy-to-use user interfaces.</p>
+            </div>
+            <!-- service 4 -->
+            <div class="service-card">
+                <img src="./img/digital.png" alt="Digital Marketing Service">
+                <h3>Digital Marketing</h3>
+                <p>We help businesses improve their online presence.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+
+        <!-- section heading -->
+        <div class="section-heading">
+            <h2>What Our Students Say</h2>
+            <p>Hear from students who learned with TechNova.</p>
+        </div>
+
+        <!-- Testimonials Container -->
+        <div class="testimonials-container">
+
+            <!-- Review 1 -->
+            <div class="testimonials-card">
+                <p>
+                    TechNova helped me improve my web development
+                    skills. The learning experience was great.
+                </p>
+                <h3>Rahul Sharma</h3>
+                <span>Web Development Student</span>
+            </div>
+
+            <div class="testimonials-card">
+                <p>
+                    The courses are easy to understand and the
+                    practical learning was very helpful.
+                </p>
+                <h3>Priya Patel</h3>
+                <span>App Development Student</span>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="testimonials-card">
+                <p>
+                    I learned useful design skills and gained
+                    confidence in creating user interfaces.
+                </p>
+                <h3>Amit Verma</h3>
+                <span>UI/UX Design Student</span>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- Contact / Enquiry Section -->
+    <section class="contact" id="contact">
+
+        <!--  Section Heading -->
+        <div class="section-heading">
+            <h2>Get In Touch</h2>
+            <p>Have questions? Send us an enquiry.</p>
+        </div>
+
+        <!-- Enquiry Form  -->
+        <form class="contact-form" id="enquiryForm">
+
+            <!-- Full Name  -->
+            <div class="form-group">
+                <label for="name"> Full Name </label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <!--  Email -->
+            <div class="form-group">
+                <label for="email">Email Address </label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <!--  Phone Number  -->
+            <div class="form-group">
+                <label for="phone"> Phone Number </label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <!-- Select Service  -->
+            <div class="form-group">
+                <label for="service"> Select Service </label>
+                <select id="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="App Development">App Development</option>
+                    <option value="UI/UX Design">UI/UX Design</option>
+                    <option value="Digital Marketing">Digital Marketing</option>
+                </select>
+            </div>
+
+            <!--  Message  -->
+            <div class="form-group">
+                <label for="message"> Your Message </label>
+                <textarea id="message" placeholder=" Write Your Message" required></textarea>
+            </div>
+
+            <!--  Submit Button -->
+            <button type="submit" class="btn">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+    </section>
+
+    <!--  Footer Section  -->
+    <footer class="footer">
+
+        <h2>TechNova.</h2>
+
+        <p>Learn, Build and Grow With Technology.</p>
+
+        <!--  Horizontal Divider -->
+        <!-- <hr class="footer-line"> -->
+
+        <p class="copyright">
+            &copy; 2026 TechNova. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,432 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101827;
+    color: white;
+}
+
+/* Navbar Design */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #172337;
+}
+
+/* Logo Design */
+.logo {
+    color: #60A5FA;
+    font-size: 28px;
+}
+
+/* Navigation-Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+
+/* Link design */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #60A5FA;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 8%;
+}
+
+/*Hero Content  */
+.hero-content {
+    max-width: 800px;
+}
+
+/* Welcome Text */
+.hero .welcome-text {
+    color: #60A5FA;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+
+
+/* Main Heading */
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Highlight Technology */
+.hero h1 span {
+    color: #60A5FA;
+}
+
+/* Description */
+.hero p {
+    font-size: 18px;
+    color: #b0b8c5;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Button Design */
+.btn {
+    background-color: #60A5FA;
+    color: #101827;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Second Button */
+.btn-outline {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #60A5FA;
+
+}
+
+/* Button hover */
+.btn:hover {
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* About Section  */
+.about {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+/* About Content */
+.about-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* About Paragraphs */
+.about-content p {
+    color: #b0b8c5;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Services Section */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+/* section heading */
+.section-heading h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #b0b8c5;
+    margin-bottom: 40px;
+}
+
+/* Services container */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Individual Service card */
+.service-card {
+    background-color: #172337;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #30415b;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+
+}
+
+/* service card img */
+.service-card img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* service title */
+.service-card h3 {
+    color: #60A5FA;
+    margin-bottom: 15px;
+}
+
+/* service description */
+.service-card p {
+    color: #b0b8c5;
+    line-height: 1.6;
+
+}
+
+/* card hover effect */
+.service-card:hover {
+    border-color: #60A5FA;
+    transform: translateY(-5px);
+}
+
+/* Testimonials section */
+.testimonials {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+/* Testimonials Container */
+.testimonials-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual Testimonial Card */
+.testimonials-card {
+    background-color: #172337;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #30415b;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Student Review */
+.testimonials-card p {
+    color: #b0b8c5;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Student Name */
+.testimonials-card h3 {
+    color: #60A5FA;
+    margin-bottom: 8px;
+}
+
+/* Student Course */
+.testimonials-card span {
+    color: #b0b8c5;
+    font-size: 14px;
+}
+
+/* Card Hover Effect */
+.testimonials-card:hover {
+    border-color: #60A5FA;
+    transform: translateY(-5px);
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* Hero Buttons */
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .hero-buttons .btn {
+        display: block;
+        width: 180px;
+        text-align: center;
+        white-space: nowrap;
+    }
+
+    /* Services Cards */
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonials Cards */
+    .testimonials-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact Section */
+.contact {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+/*  Enquiry Form */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #172337;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #30415b;
+    text-align: left;
+}
+
+/* Form Group  */
+.form-group {
+    margin-bottom: 20px;
+
+}
+
+/*  Form Labels */
+.form-group label {
+    display: block;
+    color: white;
+    margin-bottom: 8px;
+}
+
+/* Input, Select and Textarea */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #30415b;
+    border-radius: 6px;
+    background-color: #101827;
+    color: white;
+    font-size: 15px;
+    outline: none;
+
+}
+
+
+
+
+/* Textarea  */
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/*  Focus Effect */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #60A5FA;
+}
+
+/*  Submit Button */
+.contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/*  Footer Section  */
+.footer {
+    background-color: #172337;
+    text-align: center;
+    padding: 30px 8%;
+}
+
+/* Footer Logo */
+.footer h2 {
+    color: #60A5FA;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* Footer Text */
+.footer p {
+    color: #b0b8c5;
+    margin-bottom: 10px;
+}
+
+/*  Copyright */
+.footer .copyright {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Footer Divider Line  */
+/* .footer-line{
+border: none;
+border-top: 1px solid #30415b;
+margin: 20px 0;
+} */
